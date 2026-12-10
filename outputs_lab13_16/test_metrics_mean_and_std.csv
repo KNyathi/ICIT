@@ -1,0 +1,6 @@
+,loss,loss,accuracy,accuracy,precision,precision,recall,recall,f1,f1,fit_time_seconds,fit_time_seconds
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+architecture,,,,,,,,,,,,
+GRU,0.0444,0.0039,0.9785,0.0,0.96,0.0,0.96,0.0,0.96,0.0,85.8517,10.607
+LSTM,0.0644,0.0112,0.9785,0.0108,0.9738,0.0227,0.9467,0.0611,0.9589,0.0221,70.2395,21.6544
+RNN,0.0772,0.0194,0.9677,0.0108,0.9583,0.0017,0.92,0.04,0.9385,0.0217,30.3483,5.2016

@@ -1,0 +1,3 @@
+algorithm,runs,mean_final_f,variance_final_f,mean_runtime_s,variance_runtime_s,global_success_rate
+Trust-region Newton (trust-constr),100,16.49632071959413,104.55574133986755,0.14128877321993968,0.004798535627675572,0.0
+Differential Evolution,100,0.30843730769891986,0.29388323442758535,0.35554452359004246,0.0039022793736107203,0.73

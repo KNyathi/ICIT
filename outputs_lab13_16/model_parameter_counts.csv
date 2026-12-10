@@ -1,0 +1,4 @@
+Architecture,Total parameters,Trainable parameters,Non-trainable parameters
+RNN,20201,20201,8
+LSTM,80651,80651,8
+GRU,60951,60951,8

@@ -1,0 +1,4 @@
+dataset,best_algorithm,k,silhouette_eval,calinski_harabasz_eval,davies_bouldin_eval,ARI_eval,fit_on_full_data
+ozone_level,MiniBatchKMeans,2,0.25080879627200403,910.1895274333309,1.6007466991182075,-0.00665624557379561,Полная переобученная модель MiniBatch K-Means
+ccdata,Agglomerative-Ward,2,0.8637583912032365,574.0875486572268,1.0988671836491541,,Ward на подвыборке + ближайший центр для остальных объектов
+mammoth,KMeans,10,0.41135174455668355,1644.4251169875365,0.727692669995035,,Полная переобученная модель K-Means

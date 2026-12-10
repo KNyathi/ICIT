@@ -1,0 +1,4 @@
+architecture,mean_validation_f1,std_validation_f1,mean_validation_precision,mean_validation_recall,mean_validation_accuracy,mean_validation_loss,mean_fit_time_seconds
+LSTM,0.9454,0.009,0.9549,0.9376,0.9804,0.0496,70.2395
+GRU,0.9405,0.0054,0.9501,0.9312,0.9787,0.0461,85.8517
+RNN,0.9146,0.0082,0.9023,0.9274,0.9687,0.0698,30.3483

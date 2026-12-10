@@ -1,0 +1,4 @@
+classifier,best_cv_balanced_accuracy,test_accuracy,test_balanced_accuracy,test_macro_f1,search_time_s,de_generations,best_parameters
+SVM,0.9712928153717627,0.9824561403508771,0.9811507936507937,0.9811507936507937,1.9025579250001101,2,"{'C': 0.1517423389352931, 'kernel': 'linear', 'gamma': 'scale', 'degree': 3}"
+KNN,0.9589598997493735,0.956140350877193,0.9503968253968254,0.9526381387619444,1.2005778579996331,2,"{'n_neighbors': 10, 'weights': 'uniform', 'p': 1}"
+Random Forest,0.9624686716791979,0.956140350877193,0.9503968253968254,0.9526381387619444,26.458479646999876,2,"{'n_estimators': 48, 'max_depth': 17, 'min_samples_split': 7, 'min_samples_leaf': 5, 'max_features': 0.5580133979635845}"
